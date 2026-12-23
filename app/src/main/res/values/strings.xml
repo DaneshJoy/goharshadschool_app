@@ -1,0 +1,42 @@
+<resources>
+    <string name="app_name">مدرسه گوهرشاد</string>
+    <string name="splash_loading">در حال بارگذاری…</string>
+    <string name="error_network_title">اتصال به اینترنت برقرار نیست</string>
+    <string name="error_network_message">لطفاً اتصال اینترنت خود را بررسی کنید و دوباره تلاش کنید.</string>
+    <string name="error_ssl_title">اتصال امن برقرار نشد</string>
+    <string name="error_ssl_message">گواهی امنیتی این وب‌سایت معتبر نیست؛ به دلایل امنیتی ارتباط متوقف شد.</string>
+    <string name="retry">تلاش مجدد</string>
+    <string name="no_handler_for_link">برنامه‌ای برای باز کردن این پیوند پیدا نشد.</string>
+    <string name="download_started">دانلود آغاز شد: %1$s</string>
+    <string name="download_completed">دانلود کامل شد: %1$s</string>
+    <string name="download_failed">دانلود ناموفق بود.</string>
+    <string name="download_unsupported">این پیوند برای دانلود در برنامه مجاز نیست.</string>
+    <string name="no_app_for_file">برنامه‌ای برای باز کردن این فایل پیدا نشد.</string>
+    <string name="file_picker_unavailable">برنامه‌ای برای انتخاب فایل پیدا نشد.</string>
+    <string name="file_picker_unsupported">این نوع انتخاب فایل پشتیبانی نمی‌شود.</string>
+    <string name="auth_tagline">به جمع خانواده گوهرشاد خوش آمدید</string>
+    <string name="auth_login_tab">ورود</string>
+    <string name="auth_register_tab">ثبت‌نام</string>
+    <string name="auth_login_title">خوش آمدید</string>
+    <string name="auth_login_subtitle">برای ورود به پنل کاربری، اطلاعات حساب خود را وارد کنید.</string>
+    <string name="auth_register_title">ایجاد حساب کاربری</string>
+    <string name="auth_register_subtitle">برای ساخت حساب کاربری، ایمیل و رمز عبور خود را وارد کنید.</string>
+    <string name="auth_login_identifier_hint">نام کاربری یا ایمیل</string>
+    <string name="auth_password_hint">رمز عبور</string>
+    <string name="auth_email_hint">ایمیل</string>
+    <string name="auth_remember_me">مرا به خاطر بسپار</string>
+    <string name="auth_login_button">ورود به حساب</string>
+    <string name="auth_login_loading">در حال ورود…</string>
+    <string name="auth_register_button">ثبت‌نام</string>
+    <string name="auth_register_loading">در حال ثبت‌نام…</string>
+    <string name="auth_forgot_password">رمز عبورتان را فراموش کردید؟</string>
+    <string name="auth_privacy_notice">با ثبت‌نام در مدرسه گوهرشاد، %1$s را می‌پذیرید.</string>
+    <string name="auth_privacy_link">قوانین حریم خصوصی</string>
+    <string name="auth_error_network">ارتباط با سرور برقرار نشد. اتصال اینترنت خود را بررسی کنید و دوباره تلاش کنید.</string>
+    <string name="auth_error_identifier_required">لطفاً نام کاربری یا ایمیل خود را وارد کنید.</string>
+    <string name="auth_error_password_required">لطفاً رمز عبور خود را وارد کنید.</string>
+    <string name="auth_error_email_required">لطفاً ایمیل خود را وارد کنید.</string>
+    <string name="auth_error_email_invalid">قالب ایمیل وارد شده درست نیست.</string>
+    <string name="auth_forgot_password_url" translatable="false">https://school.goharshadedu.ir/%D9%88%D8%B1%D9%88%D8%AF/?action=lostpassword</string>
+    <string name="auth_privacy_url" translatable="false">https://school.goharshadedu.ir/privacy-policy/</string>
+</resources>

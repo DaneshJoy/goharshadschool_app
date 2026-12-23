@@ -1,0 +1,344 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/authContainer"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/splash_background"
+    android:clickable="true"
+    android:focusable="true"
+    android:layoutDirection="rtl"
+    android:visibility="gone">
+
+    <View
+        android:layout_width="220dp"
+        android:layout_height="220dp"
+        android:layout_gravity="top|end"
+        android:layout_marginTop="-82dp"
+        android:layout_marginEnd="-66dp"
+        android:background="@drawable/splash_circle_teal" />
+
+    <View
+        android:layout_width="190dp"
+        android:layout_height="190dp"
+        android:layout_gravity="bottom|start"
+        android:layout_marginStart="-76dp"
+        android:layout_marginBottom="-78dp"
+        android:background="@drawable/splash_circle_gold" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:clipToPadding="false"
+        android:fillViewport="true"
+        android:overScrollMode="never"
+        android:scrollbars="none">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_horizontal"
+            android:orientation="vertical"
+            android:paddingStart="22dp"
+            android:paddingTop="16dp"
+            android:paddingEnd="22dp"
+            android:paddingBottom="28dp">
+
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="92dp"
+                android:layout_height="92dp"
+                android:layout_marginTop="4dp"
+                app:cardBackgroundColor="@color/white"
+                app:cardCornerRadius="26dp"
+                app:cardElevation="6dp"
+                app:strokeColor="@color/splash_card_stroke"
+                app:strokeWidth="1dp">
+
+                <ImageView
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:contentDescription="@string/app_name"
+                    android:padding="10dp"
+                    android:scaleType="fitCenter"
+                    android:src="@drawable/splash_logo" />
+
+            </com.google.android.material.card.MaterialCardView>
+
+            <TextView
+                android:id="@+id/authHeading"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:text="@string/app_name"
+                android:textColor="@color/brand_dark"
+                android:textSize="24sp" />
+
+            <TextView
+                android:id="@+id/authTagline"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:gravity="center"
+                android:text="@string/auth_tagline"
+                android:textColor="@color/auth_text_secondary"
+                android:textSize="12.5sp" />
+
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="22dp"
+                app:cardBackgroundColor="@color/white"
+                app:cardCornerRadius="24dp"
+                app:cardElevation="6dp"
+                app:strokeColor="@color/splash_card_stroke"
+                app:strokeWidth="1dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:paddingStart="18dp"
+                    android:paddingTop="18dp"
+                    android:paddingEnd="18dp"
+                    android:paddingBottom="20dp">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="46dp"
+                        android:background="@drawable/auth_tab_track"
+                        android:orientation="horizontal"
+                        android:padding="4dp">
+
+                        <TextView
+                            android:id="@+id/loginTab"
+                            android:layout_width="0dp"
+                            android:layout_height="match_parent"
+                            android:layout_weight="1"
+                            android:background="@drawable/auth_tab_background"
+                            android:clickable="true"
+                            android:focusable="true"
+                            android:gravity="center"
+                            android:text="@string/auth_login_tab"
+                            android:textColor="@color/auth_tab_text"
+                            android:textSize="14sp" />
+
+                        <TextView
+                            android:id="@+id/registerTab"
+                            android:layout_width="0dp"
+                            android:layout_height="match_parent"
+                            android:layout_weight="1"
+                            android:background="@drawable/auth_tab_background"
+                            android:clickable="true"
+                            android:focusable="true"
+                            android:gravity="center"
+                            android:text="@string/auth_register_tab"
+                            android:textColor="@color/auth_tab_text"
+                            android:textSize="14sp" />
+
+                    </LinearLayout>
+
+                    <TextView
+                        android:id="@+id/authFormTitle"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="18dp"
+                        android:text="@string/auth_login_title"
+                        android:textColor="@color/brand_dark"
+                        android:textSize="17sp" />
+
+                    <TextView
+                        android:id="@+id/authFormSubtitle"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="4dp"
+                        android:lineSpacingExtra="2dp"
+                        android:text="@string/auth_login_subtitle"
+                        android:textColor="@color/auth_text_secondary"
+                        android:textSize="12sp" />
+
+                    <TextView
+                        android:id="@+id/authError"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="14dp"
+                        android:background="@drawable/auth_error_background"
+                        android:drawableStart="@drawable/ic_error_24"
+                        android:drawablePadding="8dp"
+                        android:drawableTint="@color/auth_error_text"
+                        android:gravity="center_vertical|start"
+                        android:lineSpacingExtra="2dp"
+                        android:padding="12dp"
+                        android:textColor="@color/auth_error_text"
+                        android:textSize="12.5sp"
+                        android:visibility="gone"
+                        tools:ignore="UseCompatTextViewDrawableXml" />
+
+                    <LinearLayout
+                        android:id="@+id/loginForm"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical">
+
+                        <com.google.android.material.textfield.TextInputLayout
+                            android:id="@+id/loginIdentifierLayout"
+                            style="@style/AuthTextInputLayout"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="16dp"
+                            android:hint="@string/auth_login_identifier_hint"
+                            app:startIconDrawable="@drawable/ic_person_24">
+
+                            <com.google.android.material.textfield.TextInputEditText
+                                android:id="@+id/loginIdentifier"
+                                style="@style/AuthTextInputEditText"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:autofillHints="username"
+                                android:imeOptions="actionNext"
+                                android:importantForAutofill="yes"
+                                android:inputType="textEmailAddress" />
+
+                        </com.google.android.material.textfield.TextInputLayout>
+
+                        <com.google.android.material.textfield.TextInputLayout
+                            android:id="@+id/loginPasswordLayout"
+                            style="@style/AuthTextInputLayout"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="14dp"
+                            android:hint="@string/auth_password_hint"
+                            app:endIconMode="password_toggle"
+                            app:startIconDrawable="@drawable/ic_lock_24">
+
+                            <com.google.android.material.textfield.TextInputEditText
+                                android:id="@+id/loginPassword"
+                                style="@style/AuthTextInputEditText"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:autofillHints="password"
+                                android:imeOptions="actionDone"
+                                android:importantForAutofill="yes"
+                                android:inputType="textPassword" />
+
+                        </com.google.android.material.textfield.TextInputLayout>
+
+                        <com.google.android.material.checkbox.MaterialCheckBox
+                            android:id="@+id/rememberMe"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="4dp"
+                            android:minHeight="40dp"
+                            android:text="@string/auth_remember_me"
+                            android:textColor="@color/auth_text_primary"
+                            android:textSize="12.5sp"
+                            app:buttonTint="@color/auth_checkbox_tint" />
+
+                        <com.google.android.material.button.MaterialButton
+                            android:id="@+id/loginButton"
+                            style="@style/AuthPrimaryButton"
+                            android:layout_width="match_parent"
+                            android:layout_height="54dp"
+                            android:layout_marginTop="14dp"
+                            android:text="@string/auth_login_button" />
+
+                        <TextView
+                            android:id="@+id/forgotPassword"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_gravity="center_horizontal"
+                            android:layout_marginTop="8dp"
+                            android:background="?attr/selectableItemBackgroundBorderless"
+                            android:clickable="true"
+                            android:focusable="true"
+                            android:gravity="center"
+                            android:minHeight="48dp"
+                            android:paddingStart="12dp"
+                            android:paddingEnd="12dp"
+                            android:text="@string/auth_forgot_password"
+                            android:textColor="@color/brand_primary"
+                            android:textSize="12.5sp" />
+
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:id="@+id/registerForm"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:visibility="gone">
+
+                        <com.google.android.material.textfield.TextInputLayout
+                            android:id="@+id/registerEmailLayout"
+                            style="@style/AuthTextInputLayout"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="16dp"
+                            android:hint="@string/auth_email_hint"
+                            app:startIconDrawable="@drawable/ic_email_24">
+
+                            <com.google.android.material.textfield.TextInputEditText
+                                android:id="@+id/registerEmail"
+                                style="@style/AuthTextInputEditText"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:autofillHints="emailAddress"
+                                android:imeOptions="actionNext"
+                                android:importantForAutofill="yes"
+                                android:inputType="textEmailAddress" />
+
+                        </com.google.android.material.textfield.TextInputLayout>
+
+                        <com.google.android.material.textfield.TextInputLayout
+                            android:id="@+id/registerPasswordLayout"
+                            style="@style/AuthTextInputLayout"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="14dp"
+                            android:hint="@string/auth_password_hint"
+                            app:endIconMode="password_toggle"
+                            app:startIconDrawable="@drawable/ic_lock_24">
+
+                            <com.google.android.material.textfield.TextInputEditText
+                                android:id="@+id/registerPassword"
+                                style="@style/AuthTextInputEditText"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:autofillHints="newPassword"
+                                android:imeOptions="actionDone"
+                                android:importantForAutofill="yes"
+                                android:inputType="textPassword" />
+
+                        </com.google.android.material.textfield.TextInputLayout>
+
+                        <com.google.android.material.button.MaterialButton
+                            android:id="@+id/registerButton"
+                            style="@style/AuthPrimaryButton"
+                            android:layout_width="match_parent"
+                            android:layout_height="54dp"
+                            android:layout_marginTop="20dp"
+                            android:text="@string/auth_register_button" />
+
+                    </LinearLayout>
+
+                </LinearLayout>
+
+            </com.google.android.material.card.MaterialCardView>
+
+            <TextView
+                android:id="@+id/authPrivacy"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="18dp"
+                android:gravity="center"
+                android:lineSpacingExtra="3dp"
+                android:paddingStart="8dp"
+                android:paddingEnd="8dp"
+                android:textColor="@color/auth_text_secondary"
+                android:textSize="11.5sp" />
+
+        </LinearLayout>
+
+    </ScrollView>
+
+</FrameLayout>

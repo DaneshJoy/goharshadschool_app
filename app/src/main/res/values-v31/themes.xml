@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.مدرسهگوهرشاد" parent="Base.Theme.مدرسهگوهرشاد">
+        <item name="android:windowSplashScreenBackground">@color/splash_system_background</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@mipmap/ic_launcher</item>
+    </style>
+</resources>

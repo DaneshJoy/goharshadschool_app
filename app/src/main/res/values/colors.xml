@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="brand_primary">#FF39919D</color>
+    <color name="progress_track">#FFE8F1F2</color>
+    <color name="surface">#FFFFFFFF</color>
+    <color name="text_primary">#FF333333</color>
+    <color name="text_secondary">#FF777777</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="brand_dark">#FF0F4F5A</color>
+    <color name="brand_gold">#FFF4B41C</color>
+    <color name="splash_background_top">#FFECF7F8</color>
+    <color name="splash_background_center">#FFFAFDFD</color>
+    <color name="splash_background_bottom">#FFFFFFFF</color>
+    <color name="splash_card_stroke">#FFE1F0F2</color>
+    <color name="splash_decor_teal">#1F39919D</color>
+    <color name="splash_decor_gold">#26F4B41C</color>
+    <color name="splash_ring">#2E39919D</color>
+    <color name="splash_system_background">#FFF0F8F9</color>
+    <color name="auth_text_primary">#FF464749</color>
+    <color name="auth_text_secondary">#FF7D7E7F</color>
+    <color name="auth_field_bg">#FFFFFFFF</color>
+    <color name="auth_input_stroke">#FFD7E7E9</color>
+    <color name="auth_hint">#FF8FA3A6</color>
+    <color name="auth_icon_tint">#FF7CA6AB</color>
+    <color name="auth_tab_track">#FFE8F4F5</color>
+    <color name="auth_error_bg">#FFFDECEC</color>
+    <color name="auth_error_stroke">#FFF4C7C3</color>
+    <color name="auth_error_text">#FFB42318</color>
+</resources>
